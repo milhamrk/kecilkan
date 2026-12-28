@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'">
+  <title>Kecilkan | Batch image compressor</title>
+  <meta name="description" content="Resize and compress JPEG, PNG and WebP images to a target file size, right in your browser.">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icon.svg" width="36" height="36" alt="">Kecilkan</div>
+    <nav><button id="lang" type="button">ID</button><a href="https://github.com/milhamrk/kecilkan" target="_blank" rel="noopener">GitHub</a></nav>
+  </header>
+  <main>
+    <h1 data-id="Kecilkan gambar.">Shrink your images.</h1>
+    <p class="subtitle" data-id="Atur ukuran file untuk banyak gambar sekaligus. Semuanya diproses di perangkatmu.">Set a file size for a whole batch. Your photos stay on your device.</p>
+    <form>
+      <div class="left">
+        <button id="drop" type="button">
+          <svg viewBox="0 0 210 145" aria-hidden="true" fill="none">
+            <g stroke="#262137" stroke-linecap="round" stroke-width="2.6">
+              <rect x="35" y="22" width="124" height="100" rx="9" fill="#c8b4ff" transform="rotate(-13 97 72)"/>
+              <g transform="rotate(7 115 75)">
+                <rect x="52" y="25" width="123" height="100" rx="8" fill="#fff"/>
+                <rect x="62" y="35" width="103" height="74" rx="3" fill="#92d2fe"/>
+                <circle cx="135" cy="56" r="11" fill="#ffdb62"/>
+                <path d="M62 88Q87 44 120 82L147 108H65Q62 108 62 105Z" fill="#3e986b"/>
+                <path d="M87 108Q128 59 165 78V105Q165 109 161 109Z" fill="#d2ec75"/>
+              </g>
+              <path d="m180 22 9-11m-1 22 15-3M16 86 6 90m16 7-9 11"/>
+              <circle cx="57" cy="107" r="23" fill="#ff693d"/>
+              <path d="M46 107h22m-11-11v22" stroke-width="4"/>
+            </g>
+          </svg>
+          <strong data-id="Pilih gambar atau seret ke sini">Choose images or drop them here</strong>
+          <span data-id="JPG, PNG, WebP · Maksimal 50 gambar">JPG, PNG, WebP · Up to 50 images</span>
+        </button>
+        <input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        <div class="bar"><span id="summary" aria-live="polite"></span><button type="button" id="clear" hidden data-id="Hapus semua">Clear all</button></div>
+        <div id="queue"></div>
+      </div>
+      <fieldset>
+        <div class="setting">
+          <label for="target" data-id="Batas ukuran per gambar">Target size per image</label>
+          <div class="presets">
+            <button type="button" data-kb="200">200 KB</button>
+            <button type="button" data-kb="500" aria-pressed="true">500 KB</button>
+            <button type="button" data-kb="1000">1 MB</button>
+          </div>
+          <div class="unit"><input id="target" type="number" min="1" max="50000" value="500" required><span>KB</span></div>
+        </div>
+        <div class="pair">
+          <div><label for="format" data-id="Format hasil">Save as</label><select id="format"><option value="jpeg">JPG</option><option value="webp">WebP</option><option value="png">PNG</option></select></div>
+          <div><label for="edge" data-id="Sisi terpanjang">Longest edge</label><div class="unit"><input id="edge" type="number" min="1" max="8192" value="1920" required><span>px</span></div></div>
+        </div>
+        <p id="hint"></p>
+        <button type="submit" id="run"><span data-id="Kecilkan gambar">Compress images</span></button>
+        <button type="button" id="zip" hidden data-id="Unduh semua (.zip)">Download all (.zip)</button>
+      </fieldset>
+    </form>
+    <p role="alert" id="error"></p>
+    <footer><span data-id="Bisa dipakai offline">Works offline</span> · <a href="https://github.com/milhamrk/kecilkan/releases/latest" data-id="Unduh aplikasi">Download app</a></footer>
+  </main>
+</body>
+</html>
