@@ -7,7 +7,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-188565" alt="MIT"></a>
 </p>
 <p align="center">
-  <a href="README.md">English</a> · <b>Bahasa Indonesia</b> · <a href="https://milhamrk.github.io/kecilkan/">Coba langsung</a> · <a href="https://github.com/milhamrk/kecilkan/releases/latest">Unduh</a>
+  <a href="README.md">English</a> · <b>Bahasa Indonesia</b> · <a href="https://github.com/milhamrk/kecilkan/releases/latest">Unduh</a>
 </p>
 
 ![Kecilkan](preview.png)
@@ -22,9 +22,9 @@ Pilih **200 KB**, masukkan foto, lalu tekan **Kecilkan gambar**. Unduh satu per 
 | Foto produk | 500 KB · WebP · 1600 px |
 | Tangkapan layar transparan | 1 MB · PNG · 1920 px |
 
-## Pakai online atau offline
+## Pakai offline
 
-[Buka aplikasinya](https://milhamrk.github.io/kecilkan/) atau unduh **kecilkan-offline.zip** di [halaman rilis](https://github.com/milhamrk/kecilkan/releases/latest). Ekstrak lalu buka `index.html` langsung di browser.
+Unduh **kecilkan-offline.zip** di [halaman rilis](https://github.com/milhamrk/kecilkan/releases/latest). Ekstrak lalu buka `index.html` langsung di browser.
 
 - Masukkan hingga 50 gambar sekaligus. File di atas 50 MB akan dilewati.
 - Ketik batas sendiri dalam KB desimal. Sisi terpanjang membatasi resolusi tanpa memperbesar gambar kecil.

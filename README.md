@@ -7,7 +7,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-188565" alt="MIT"></a>
 </p>
 <p align="center">
-  <b>English</b> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="https://milhamrk.github.io/kecilkan/">Live demo</a> · <a href="https://github.com/milhamrk/kecilkan/releases/latest">Download</a>
+  <b>English</b> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="https://github.com/milhamrk/kecilkan/releases/latest">Download</a>
 </p>
 
 ![Kecilkan](preview.png)
@@ -22,9 +22,9 @@ Pick **200 KB**, add your photos, then press **Compress images**. Download indiv
 | Product images | 500 KB · WebP · 1600 px |
 | Screenshot with transparency | 1 MB · PNG · 1920 px |
 
-## Run online or offline
+## Run offline
 
-[Open the app](https://milhamrk.github.io/kecilkan/) or grab **kecilkan-offline.zip** from [Releases](https://github.com/milhamrk/kecilkan/releases/latest). Extract the archive and double-click `index.html`. No server, account, package manager or browser extension is required.
+Grab **kecilkan-offline.zip** from [Releases](https://github.com/milhamrk/kecilkan/releases/latest). Extract the archive and double-click `index.html`. No server, account, package manager or browser extension is required.
 
 - Drop up to 50 images per batch. Files over 50 MB are skipped.
 - Set a custom limit in decimal KB. The longest edge is a ceiling and smaller inputs keep their dimensions when possible.
